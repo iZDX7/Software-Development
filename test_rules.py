@@ -9,11 +9,13 @@ from rules import can_create, order_status
 # Add TC1-TC2 to LIMIT_CASES and TC3-TC4 to SPECIAL_CASES.
 # ------------------------------------------------------------
 
+
 # can_create(people, total_sar)  ->  True or False
 LIMIT_CASES = [
-    (3, 150, True),  # example: normal order
-    # add TC1 and TC2 here, one per line
+    (2, 100, True),  # TC1: minimum valid order (2 people, 100 SAR)
+    (2, 99, False),  # TC2: value immediately below the minimum
 ]
+
 
 # order_status(total_sar)  ->  "ready" or "on_hold"
 SPECIAL_CASES = [
