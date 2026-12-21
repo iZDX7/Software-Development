@@ -17,11 +17,13 @@ LIMIT_CASES = [
 ]
 
 
+
 # order_status(total_sar)  ->  "ready" or "on_hold"
 SPECIAL_CASES = [
-    (150, "ready"),  # example: total well above the minimum
-    # add TC3 and TC4 here, one per line
+    (100, "ready"),  # TC3: boundary immediately before the order goes on hold
+    (99, "on_hold"),  # TC4: exact boundary where the order goes on hold
 ]
+
 
 
 # Don't change anything below this line.
