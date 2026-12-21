@@ -254,10 +254,10 @@ For a bug fix, link the Pull Request to the relevant issue using `Closes #ISSUE_
 
 | Team role | Member name | GitHub username |
 |---|---|---|
-| Product Owner | `[Add name]` | `[@username]` |
-| Software Developer | `[Add name]` | `[@username]` |
-| QA Tester | `[Add name]` | `[@username]` |
-| QA Engineer | `[Add name]` | `[@username]` |
+| Product Owner | `زياد المعشوق` | `iZDX7` |
+| Software Developer | `اياد المعشوق` | `X13rew` |
+| QA Tester | `ابراهيم المشاري` | `Abokhalil502` |
+| QA Engineer | `حسين الموسى` | `MrhussTheCoder` |
 
 Replace the placeholders with the team's actual names and GitHub usernames before submitting the project.
 
