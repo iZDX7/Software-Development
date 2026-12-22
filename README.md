@@ -256,12 +256,13 @@ For a bug fix, link the Pull Request to the relevant issue using `Closes #ISSUE_
 
 ## Team
 
+Team name: **G1**
+
 | Team role | Member name | GitHub username |
 |---|---|---|
 | Product Owner | `زياد المعشوق` | `iZDX7` |
 | Software Developer | `اياد المعشوق` | `X13rew` |
-| QA Tester | `ابراهيم المشاري` | `Abokhalil502` |
-| QA Engineer | `حسين الموسى` | `MrhussTheCoder` |
+| QA Tester / QA Engineer | `ابراهيم المشاري` | `Abokhalil502` |
 
 ## Project information
 
