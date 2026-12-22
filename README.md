@@ -262,7 +262,8 @@ Team name: **G1**
 |---|---|---|
 | Product Owner | `زياد المعشوق` | `iZDX7` |
 | Software Developer | `اياد المعشوق` | `X13rew` |
-| QA Tester / QA Engineer | `ابراهيم المشاري` | `Abokhalil502` |
+| QA Tester | `ابراهيم المشاري` | `Abokhalil502` |
+| QA Engineer | `حسين الموسى` | `MrhussTheCoder` |
 
 ## Project information
 
