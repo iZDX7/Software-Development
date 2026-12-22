@@ -8,7 +8,7 @@
 
 **Make group orders easier to validate, understand, and maintain.**
 
-[Repository](https://github.com/Twqedu/rp05-final-group-order) · [Report an issue](https://github.com/Twqedu/rp05-final-group-order/issues)
+[Repository](https://github.com/iZDX7/Software-Development) · [Report an issue](https://github.com/iZDX7/Software-Development/issues)
 
 ---
 
@@ -74,7 +74,7 @@ flowchart TD
 ## Project structure
 
 ```text
-rp05-final-group-order/
+Software-Development/
 │
 ├── rules.py          # Business rules and validation functions
 ├── test_rules.py     # Boundary and special-rule test cases
@@ -114,13 +114,13 @@ python3 --version
 ### 2. Download the project
 
 ```bash
-git clone https://github.com/Twqedu/rp05-final-group-order.git
+git clone https://github.com/iZDX7/Software-Development.git
 ```
 
 Move into the project directory:
 
 ```bash
-cd rp05-final-group-order
+cd Software-Development
 ```
 
 ### 3. Create a virtual environment (Optional)
@@ -154,10 +154,13 @@ python -m py_compile rules.py test_rules.py
 
 If the command finishes without an error, Python can compile both files.
 
-### 5. Run the test file
+### 5. Run the tests
+
+Install the test tools from `requirements-dev.txt`, then run the tests:
 
 ```bash
-python test_rules.py
+python3 -m pip install -r requirements-dev.txt
+python3 -m pytest test_rules.py -v
 ```
 
 Use the test cases in `test_rules.py` to verify the participant limits and the special minimum-order rule.
@@ -167,6 +170,7 @@ Use the test cases in `test_rules.py` to verify the participant limits and the s
 The project exposes these rule functions:
 
 - `can_create(people, total_sar)` — checks whether the group and order total satisfy the creation rules; returns `True` or `False`.
+- `person_share(items_sar, delivery_sar, people)` — calculates what one person pays: their own items plus an equal part of the delivery cost.
 - `order_status(total_sar)` — returns `ready` or `on_hold` according to the 100 SAR minimum.
 
 Quick manual check:
@@ -259,13 +263,11 @@ For a bug fix, link the Pull Request to the relevant issue using `Closes #ISSUE_
 | QA Tester | `ابراهيم المشاري` | `Abokhalil502` |
 | QA Engineer | `حسين الموسى` | `MrhussTheCoder` |
 
-Replace the placeholders with the team's actual names and GitHub usernames before submitting the project.
-
 ## Project information
 
 - **Course:** RP05 — Software Development
 - **Scenario:** B — Group Order
-- **Repository:** [Twqedu/rp05-final-group-order](https://github.com/Twqedu/rp05-final-group-order)
+- **Repository:** [iZDX7/Software-Development](https://github.com/iZDX7/Software-Development)
 - **Primary language:** Python
 
 ---
