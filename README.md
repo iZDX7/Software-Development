@@ -272,7 +272,7 @@ Team name: **G1**
 - **Repository:** [iZDX7/Software-Development](https://github.com/iZDX7/Software-Development)
 - **Primary language:** Python
 
-----
+---
 
 <div align="center">
 
